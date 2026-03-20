@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>售后服务</title>
+<style>
+body{
+    font-family: Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+    background:#f5f5f5;
+}
+.box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+button{
+    padding:10px 20px;
+    font-size:16px;
+    background:#07c160;
+    color:white;
+    border:none;
+    border-radius:5px;
+}
+#info{
+    margin-top:20px;
+    display:none;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2>售后/咨询服务</h2>
+    <p>如需人工协助，请点击下方按钮</p >
+
+    <button onclick="show()">联系客服</button>
+
+    <div id="info">
+        <p>微信号：naya19980505</p >
+        <p>QQ号：505663928</p >
+    </div>
+</div>
+
+<script>
+function show(){
+    document.getElementById("info").style.display="block";
+}
+</script>
+
+</body>
+</html>
